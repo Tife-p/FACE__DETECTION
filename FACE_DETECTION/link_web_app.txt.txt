@@ -1,0 +1,3 @@
+Hosting link will be added after deployment.
+Note: This project was tested on Python 3.10 with TensorFlow 2.15.0. 
+If Python 3.12 is used, TensorFlow may show DLL errors.
